@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shams Huseynzada | Digital Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="home">
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Home"><span class="brand-mark">S</span><span>Shams</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero shell">
+      <div class="hero-copy">
+        <p class="eyebrow">HELLO, I'M SHAMS HUSEYNZADA</p>
+        <h1>Welcome to my<br><em>digital portfolio.</em></h1>
+        <p class="hero-intro">A second-year Math student at ADA University, with interests in music, acting, technology, finance, and business.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="about.html">Explore my story <span>→</span></a>
+          <a class="button secondary" href="projects.html">See my projects</a>
+        </div>
+        <div class="mini-stats" aria-label="Portfolio highlights">
+          <div><strong>3</strong><span>Projects</span></div>
+          <div><strong>1</strong><span>Big dream</span></div>
+          <div><strong>∞</strong><span>Curiosity</span></div>
+        </div>
+      </div>
+
+      <div class="portrait-column">
+        <div class="portrait-card" id="portraitCard">
+          <div class="tape tape-left"></div>
+          <div class="tape tape-right"></div>
+          <div class="portrait-frame">
+            <img id="profilePreview" src="assets/profile.png" alt="Shams Huseynzada">
+            <div class="portrait-placeholder" id="portraitPlaceholder" hidden></div>
+          </div>
+          <span class="sticker sticker-one">SHAMS</span>
+          <span class="sticker sticker-two">★</span>
+        </div>
+        <label class="upload-button" for="profileUpload">+ Add photo</label>
+        <input class="visually-hidden" id="profileUpload" type="file" accept="image/*">
+        <blockquote class="famous-quote">“The future belongs to those who believe in the beauty of their dreams.”<cite>— Eleanor Roosevelt</cite></blockquote>
+      </div>
+    </section>
+
+    <section class="aesthetic-game shell" aria-labelledby="aestheticTitle">
+      <div class="aesthetic-copy">
+        <p class="eyebrow">INTERACTIVE PROFILE</p>
+        <h2 id="aestheticTitle">Explore my skill set</h2>
+        <p>Run the skill scan to reveal the areas I am developing.</p>
+      </div>
+      <div class="look-maker">
+        <div class="look-preview" id="lookPreview" aria-live="polite">
+          <span class="look-sparkle sparkle-a">01</span>
+          <div class="skill-radar" aria-hidden="true">
+            <span></span><span></span><span></span><span></span>
+          </div>
+          <strong id="lookName">System ready</strong>
+        </div>
+        <div class="look-controls">
+          <button class="button primary finish-look" id="finishLook" type="button">Run skill scan <span>→</span></button>
+          <p class="look-result" id="lookResult" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <p>Built with curiosity and code.</p>
+      <a href="https://github.com/Sh-coder97/website-shams-site" target="_blank" rel="noopener" aria-label="GitHub repository">⌘ GitHub</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
