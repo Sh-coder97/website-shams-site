@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Shams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="projects">
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Home"><span class="brand-mark">S</span><span>Shams</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a href="about.html">About</a><a class="active" href="projects.html">Projects</a><a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell page-main">
+    <header class="page-heading">
+      <p class="eyebrow">MY WORK · 2026</p>
+      <h1>Built through <em>logic &amp; practice</em></h1>
+      <p>A collection of projects where teamwork, technology, and curiosity came together.</p>
+    </header>
+
+    <section class="project-list">
+      <article class="project-card">
+        <div class="project-art logic-art">
+          <img src="assets/logic-gates.jpg" alt="Breadboard used to build logic gates">
+        </div>
+        <div class="project-copy">
+          <p class="project-number">PROJECT 01</p>
+          <h2>Logic Gates</h2>
+          <p>We built and tested XOR, OR, AND, and NOT gates, connecting binary logic to real circuits and observing how tiny decisions create useful outputs.</p>
+          <div class="tag-row"><span>Circuits</span><span>Binary Logic</span><span>Teamwork</span></div>
+        </div>
+      </article>
+
+      <article class="project-card reverse">
+        <div class="project-art school-art">
+          <img src="assets/hour-of-code.png" alt="Children participating in the Hour of Code visit">
+        </div>
+        <div class="project-copy">
+          <p class="project-number">PROJECT 02 · HOUR OF CODE</p>
+          <h2>Sharing the Code</h2>
+          <p>We visited Kalbajar District Secondary School #56 and taught AI, computer science, and bug arena activities to children in need, turning a classroom visit into a chance to learn together.</p>
+          <div class="tag-row"><span>Teaching</span><span>AI</span><span>Computer Science</span></div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-art robot-art">
+          <img src="assets/robotics.png" alt="Robotics project and coded path">
+        </div>
+        <div class="project-copy">
+          <p class="project-number">PROJECT 03</p>
+          <h2>Robotics</h2>
+          <p>We coded the robot to follow a given path, using careful commands and repeat testing to improve its movement and accuracy.</p>
+          <div class="tag-row"><span>Coding</span><span>Movement</span><span>Testing</span></div>
+        </div>
+      </article>
+    </section>
+
+    <section class="logic-game" aria-labelledby="logicGameTitle">
+      <div class="logic-heading">
+        <div><p class="eyebrow">GAMIFIED LAB</p><h2 id="logicGameTitle">Logic Gate Dash</h2></div>
+        <div class="logic-score">Best <strong id="gateBest">0</strong></div>
+      </div>
+      <p>Choose the output for each gate. Three in a row wins a sparkle badge.</p>
+      <div class="gate-challenge">
+        <div class="gate-values"><span id="gateA">1</span><span id="gateB">0</span></div>
+        <div class="gate-name" id="gateName">AND</div>
+        <div class="gate-options" id="gateOptions">
+          <button type="button" data-output="0">0</button>
+          <button type="button" data-output="1">1</button>
+        </div>
+      </div>
+      <p class="gate-result" id="gateResult" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><p>Built with curiosity and code.</p><a href="https://github.com/Sh-coder97/website-shams-site" target="_blank" rel="noopener" aria-label="GitHub repository">⌘ GitHub</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
