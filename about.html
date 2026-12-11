@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About | Shams</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="about">
+  <div class="sparkles" aria-hidden="true"></div>
+  <header class="nav-wrap">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Home"><span class="brand-mark">S</span><span>Shams</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="projects.html">Projects</a><a href="contact.html">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="shell page-main">
+    <header class="page-heading">
+      <p class="eyebrow">PLAYER PROFILE · LV. <span id="levelValue">1</span></p>
+      <h1>About <em>me</em></h1>
+      <p>Tap each question card to unlock a piece of my story and earn XP.</p>
+    </header>
+
+    <section class="xp-panel" aria-label="Experience progress">
+      <div class="xp-avatar">S</div>
+      <div class="xp-progress-wrap">
+        <div class="xp-label"><strong>Curiosity XP</strong><span><b id="xpValue">0</b>/100 XP</span></div>
+        <div class="xp-track"><div class="xp-fill" id="xpFill"></div></div>
+      </div>
+      <div class="level-badge" id="levelBadge">LV. 1</div>
+    </section>
+
+    <section class="story-grid" aria-label="About question cards">
+      <article class="story-card">
+        <button type="button" class="story-question" aria-expanded="false"><span>01</span><strong>Who am I?</strong><b>+20 XP</b></button>
+        <div class="story-answer"><p>I'm Shams Huseynzada, a second-year Math student at ADA University who enjoys learning, creativity, technology, and music.</p></div>
+      </article>
+      <article class="story-card">
+        <button type="button" class="story-question" aria-expanded="false"><span>02</span><strong>What do I study?</strong><b>+20 XP</b></button>
+        <div class="story-answer"><p>I chose Math because I have a strong interest in it. I am especially drawn to logical thinking, problem solving, and the challenge of understanding difficult ideas.</p></div>
+      </article>
+      <article class="story-card">
+        <button type="button" class="story-question" aria-expanded="false"><span>03</span><strong>What are my interests?</strong><b>+20 XP</b></button>
+        <div class="story-answer"><p>Since childhood, I have been interested in books, acting, and music. My favorite musicians include Chase Atlantic, The Weeknd, and Chris Grey.</p></div>
+      </article>
+      <article class="story-card">
+        <button type="button" class="story-question" aria-expanded="false"><span>04</span><strong>What energizes me?</strong><b>+20 XP</b></button>
+        <div class="story-answer"><p>I have a talent for acting and a good voice, although my parents are against developing that path professionally. I enjoy music and creative expression.</p></div>
+      </article>
+      <article class="story-card">
+        <button type="button" class="story-question" aria-expanded="false"><span>05</span><strong>What are my future plans?</strong><b>+20 XP</b></button>
+        <div class="story-answer"><p>I plan to work in the financial sector and build my own business. I also continue improving my programming through Codecademy.</p></div>
+      </article>
+    </section>
+
+    <section class="interests-grid" aria-label="Interests and learning">
+      <article class="interest-card">
+        <img src="https://sh-coder97.github.io/SITE-1101/assets/images/music.jpeg" alt="Music-themed illustration">
+        <div>
+          <p class="eyebrow">INTERESTS</p>
+          <h2>Books, acting &amp; music</h2>
+          <p>My favorite musicians are Chase Atlantic, The Weeknd, and Chris Grey. Acting is one of my talents, and I have a good voice, even though I am not currently developing it professionally.</p>
+        </div>
+      </article>
+      <article class="interest-card learning-card">
+        <p class="eyebrow">CONTINUOUS LEARNING</p>
+        <h2>Codecademy</h2>
+        <p>I use Codecademy to build programming skills through structured, hands-on courses. This learning process helps me understand core concepts and apply them confidently in projects.</p>
+      </article>
+    </section>
+
+    <section class="quiz-card" aria-labelledby="quizTitle">
+      <div class="quiz-heading">
+        <div><p class="eyebrow">BONUS QUEST</p><h2 id="quizTitle">How well do you know me?</h2></div>
+        <div class="quiz-score">Score <strong id="quizScore">0</strong>/3</div>
+      </div>
+      <div id="quizQuestions">
+        <fieldset class="quiz-question">
+          <legend>1. Which university do I attend?</legend>
+          <label><input type="radio" name="q1" value="ADA University"> ADA University</label>
+          <label><input type="radio" name="q1" value="Baku State University"> Baku State University</label>
+        </fieldset>
+        <fieldset class="quiz-question">
+          <legend>2. What is my field of study?</legend>
+          <label><input type="radio" name="q2" value="Math"> Math</label>
+          <label><input type="radio" name="q2" value="Computer Science"> Computer Science</label>
+        </fieldset>
+        <fieldset class="quiz-question">
+          <legend>3. Which learning platform do I use for programming?</legend>
+          <label><input type="radio" name="q3" value="Codecademy"> Codecademy</label>
+          <label><input type="radio" name="q3" value="Coursera"> Coursera</label>
+        </fieldset>
+      </div>
+      <button class="button primary" id="submitQuiz" type="button">Check my score</button>
+      <p class="quiz-result" id="quizResult" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-inner"><p>Built with curiosity and code.</p><a href="https://github.com/Sh-coder97/website-shams-site" target="_blank" rel="noopener" aria-label="GitHub repository">⌘ GitHub</a></div></footer>
+  <script src="script.js"></script>
+</body>
+</html>
